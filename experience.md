@@ -62,6 +62,16 @@ Led Marine Environment Laboratory sessions, guided students through experimental
 
 ## Talks & service
 
+### AGU 2026 · Oral presentation
+**December 2026 · San Francisco, CA**
+
+Observed Equatorward Shift Events of the Gulf Stream near Cape Hatteras and Their Atmospheric Forcing.
+
+### Physical Oceanography Dissertation Symposium (PODS XIV) · Oral presentation
+**December 2026 · Kauaʻi, HI**
+
+Multi-Scale Variability and Dynamical Controls of the Gulf Stream from Long-Term High-Frequency Radar Observations.
+
 ### Ocean Sciences Meeting · Student Session Moderator
 **2026 · Glasgow, UK**
 

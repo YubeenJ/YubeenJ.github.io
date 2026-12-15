@@ -36,7 +36,7 @@ Pusan National University
 ## Awards & fellowships
 
 - **2027 — Department dissertation completion fellowship (selected).** Earth, Marine, and Environmental Sciences, UNC Chapel Hill.
-- **2026 — Physical Oceanography Dissertation Symposium (selected participant).** PODS XIV.
+- **2026 — Physical Oceanography Dissertation Symposium (PODS XIV).** Selected participant and oral presenter, Kauaʻi, HI.
 - **2022 — Gussenhoven Graduate Student Fellowship.** UNC Chapel Hill · $4,000.
 - **2021 — Best student poster award.** Korean Society of Oceanography · Physical Oceanography.
 - **2020 — Oral Presentation Grand Prize.** Ocean & Atmosphere Science Interdisciplinary Studies · KHOA.
